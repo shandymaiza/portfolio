@@ -6,13 +6,13 @@ const skills = [
     { name: "HTML/CSS", level:80, category:"frontend" },
     { name: "JavaScript", level:80, category:"frontend" },
     { name: "Tailwind CSS", level:80, category:"frontend" },
-    { name: "React", level:80, category:"frontend" },
+    { name: "React", level:70, category:"frontend" },
 
     //Backend
-    { name: "Node.js", level:80, category:"backend" },
-    { name: "Python", level:80, category:"backend" },
-    { name: "PHP", level:80, category:"backend" },
-    { name: "MySQL", level:70, category:"backend"},
+    { name: "Node.js", level:70, category:"backend" },
+    { name: "Python", level:70, category:"backend" },
+    { name: "PHP", level:70, category:"backend" },
+    { name: "MySQL", level:65, category:"backend"},
 
     //Tools
     { name: "Github", level:80, category:"tools" },
@@ -21,8 +21,8 @@ const skills = [
     { name: "Google Colab", level:85, category:"tools"},
 
     //AI
-    { name: "Tensorflow", level:70, category:"AI" },
-    { name: "Scikit-learn", level:70, category:"AI"},
+    { name: "Tensorflow", level:65, category:"AI" },
+    { name: "Scikit-learn", level:65, category:"AI"},
 
     
 ];
